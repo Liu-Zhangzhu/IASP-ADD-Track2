@@ -1,0 +1,1 @@
+Use only trusted local checkpoints. Keep challenge material and generated reports outside version control. Inspect all new files before publishing. This repository does not contain credentials or competition data.
